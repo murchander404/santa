@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тайный Санта 🎄</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Рандом темы срабатывает сразу на <html> до отрисовки <body> -->
+  <script src="script.js"></script>
+</head>
+<body>
+  <main class="scene">
+    <p class="hint" id="hint-text">Нажми на печать, чтобы открыть письмо</p>
+
+    <div class="envelope" id="envelope">
+      <!-- Задняя стенка -->
+      <div class="env-back"></div>
+
+      <!-- Выезжающее письмо -->
+      <article class="letter" id="letter">
+        <div class="letter-badge" id="user-initials">🎅</div>
+        <span class="letter-dept" id="user-dept">Загрузка...</span>
+        <h1 class="letter-name" id="user-name">Тайный Санта</h1>
+        <div class="letter-divider"></div>
+        <p class="letter-label">Пожелания к подарку:</p>
+        <p class="letter-wish" id="user-wish">Открываем конверт...</p>
+      </article>
+
+      <!-- Передний карман конверта -->
+      <div class="env-pocket"></div>
+
+      <!-- Верхний 3D-клапан -->
+      <div class="env-flap"></div>
+
+      <!-- Круглая печать-кнопка -->
+      <button class="seal" id="seal-btn" type="button" aria-label="Открыть конверт">
+        <span>🎄</span>
+      </button>
+    </div>
+  </main>
+</body>
+</html>
