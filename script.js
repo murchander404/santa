@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (!response.ok) throw new Error('Ошибка загрузки data.json');
 
     const users = await response.json();
-    const person = users[userId];
+    const person = Object.hasOwn(users, userId) ? users[userId] : null;
 
     if (!person) {
       deptEl.textContent = 'Не найдено';
@@ -50,7 +50,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     // Подставляем данные в карточку
     nameEl.textContent = `${person.lastName} ${person.firstName}`;
     deptEl.textContent = person.department;
-    wishEl.textContent = person.wish;
+    renderWish(person.wish, wishEl);
 
     // Собираем инициалы для круглого бейджа
     const firstInitial = person.firstName ? person.firstName[0] : '';
@@ -62,3 +62,43 @@ document.addEventListener('DOMContentLoaded', async () => {
     wishEl.textContent = 'Если открываешь файл локально с диска, запусти через Live Server в VS Code или на GitHub Pages.';
   }
 });
+
+function renderWish(wish, container) {
+  container.textContent = '';
+
+  if (typeof wish === 'string') {
+    const p = document.createElement('p');
+    p.style.whiteSpace = 'pre-line';
+    p.textContent = wish;
+    container.append(p);
+    return;
+  }
+
+  if (!Array.isArray(wish)) return;
+
+  const ul = document.createElement('ul');
+  for (const item of wish) {
+    const li = document.createElement('li');
+
+    if (typeof item === 'string') {
+      li.textContent = item;
+    } else if (item && typeof item === 'object') {
+      if (item.prefix) li.append(item.prefix);
+
+      const a = document.createElement('a');
+      a.textContent = item.text ?? item.url ?? '';
+      if (/^https?:\/\//i.test(item.url ?? '')) {
+        a.href = item.url;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+      }
+      li.append(a);
+
+      if (item.suffix) li.append(item.suffix);
+    }
+
+    ul.append(li);
+  }
+
+  container.append(ul);
+}

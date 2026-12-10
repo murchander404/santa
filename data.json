@@ -5,10 +5,197 @@
     "department": "IT-отдел",
     "wish": "Хороший зерновой кофе, тёплый плед или атмосферная настольная игра"
   },
-  "9a7f4c12e8": {
-    "lastName": "Иванова",
-    "firstName": "Анна",
-    "department": "Бухгалтерия",
-    "wish": "Ароматическая свеча с запахом хвои и мандаринов, вкусный листовой чай"
+  "yR5RWsxojOE1": {
+    "lastName": "Воронков",
+    "firstName": "Денис",
+    "department": "Отдел Продаж",
+    "wish": "Хочу набор для чайной церемонии."
+  },
+    "vH5FDIfrteNc": {
+    "lastName": "Аленов",
+    "firstName": "Руслан",
+    "department": "Руководитель Сервиса",
+    "wish": "Внешний жесткий диск,\nНабор китайского чая,\nНеобычный пивной стакан,\nКнигу - не про работу, можно про приключения,\nКонструктор лего или аналог."
+  },
+  "2ePinCuFT9DP": {
+    "lastName": "Богова",
+    "firstName": "Светлана",
+    "department": "Клиентский Отдел",
+    "wish": "Хочу что-то связанное с Новым Годом, может елочная игрушка, может плед или носки, а может кружка."
+  },
+  "np8YJ5bcbH6N": {
+    "lastName": "Руднева",
+    "firstName": "Екатерина",
+    "department": "Кредитно-страховой отдел",
+    "wish": "Статуэтку Кошечки, Набор рюмок, Сертификат в ЛеманаПро, Теплый плед."
+  },
+  "qZGcm3zSrEls": {
+    "lastName": "Буянов",
+    "firstName": "Илья",
+    "department": "Генеральный Директор",
+    "wish": "Playstation 5 Pro,\nДиски R21 на Cayenne оригинальные от GTS,\nОригинальный набор пневмоподвески Cayenne 957,\nСертификат в Золотое Яблоко любого номинала (заканчиваются духи Т_Т)"
+  },
+    "JF0cl0wy5jGj": {
+    "lastName": "Насонова",
+    "firstName": "Виктория",
+    "department": "Экономист",
+"wish": [
+      "Билет в ТЮЗ на «Пиковую даму» — на остальных спектаклях уже была",
+      "«Щегол» Донны Тартт",
+      "Массажная расчёска Tangle Teezer",
+      "Индивидуальная тренировка по танцам (edprostranstvo)",
+      {
+        "prefix": "Вариант с ",
+        "text": "Яндекс Маркета",
+        "url": "https://market.yandex.ru/card/nabor-plastikovykh-razdelochnykh-dosok-pragma-bubek-2-sht-s-ruchkami-khvoyno-rozovyy/5353291432?do-waremd5=dvHMO04q5mj_0SjEdgLPkg&clid=703&ysclid=mxh5cgkhvw536285333"
+      }
+    ]
+  },
+    "LbW8acrdZM2B": {
+    "lastName": "Кононов",
+    "firstName": "Алексей",
+    "department": "Отдел Продаж",
+    "wish": "Десять десятков яиц или около того, желательно деревенские ^_^,\nПодписка на Яндекс 3/6/12 месяцев на Ваш выбор."
+  },
+    "EgzG6tjfuUkE": {
+    "lastName": "Тихонов",
+    "firstName": "Владислав",
+    "department": "Техник по подготовке Автомобилей",
+    "wish": "Полностью Вам доверяю, на Ваш выбор."
+  },
+    "7E9Oie1T45ny": {
+    "lastName": "Церцевадзе",
+    "firstName": "Эдиш",
+    "department": "Отдел Продаж",
+    "wish": "Ящик Adrenaline - чОный,\nСковородка с крышкой - Хорошая,\nШоколадка Ritter Sport - Разный!"
+  },
+    "giqEQSAJxL2w": {
+    "lastName": "Велиев",
+    "firstName": "Виталий",
+    "department": "Отдел Продаж",
+    "wish": [
+      "Сертификат в Hederson",
+      {
+        "text": "Рубашка",
+        "url": "https://www.wildberries.ru/catalog/977240655/detail.aspx?size=1523546847",
+        "suffix": " из GTA"
+      }
+    ]
+  },
+    "5fp1mO3NRdkH": {
+    "lastName": "Лонин",
+    "firstName": "Павел",
+    "department": "Техник по подготовке Автомобилей",
+    "wish": [
+      "Любой Швейцарский нож",
+      "Набор вонючек в машину",
+      {
+        "text": "Конструктор Ауди",
+        "url": "https://www.wildberries.ru/catalog/1372240903/detail.aspx"
+      }
+    ]
+  },
+    "rd80Fbbs06tR": {
+    "lastName": "Кулаков",
+    "firstName": "Максим",
+    "department": "Отдел Продаж",
+    "wish": "Хочу упаковку Пива Miller, но только не из КБ, продается в СуперСемь; либо что-то на Ваш вкус."
+  },
+    "kgORF7o9EM3t": {
+    "lastName": "Смотров",
+    "firstName": "Алексей",
+    "department": "Отдел Продаж",
+    "wish": "Книга: Сергей Довлатов — «Чемодан»,\nКнига: Герман Гессе — «Степной волк»,\nДля дома: варежка для сбора шерсти с одежды,\nВкусное / впечатления: пирожное из «Пеше миньон» или из «Яблоньки» или сертификат в Surf Coffee."
+  },
+    "x2fiwnyIRTE0": {
+    "lastName": "Тумакова",
+    "firstName": "Надежда",
+    "department": "Товаровед/Диспонент/Оформитель",
+    "wish": [
+      {
+        "text": "Аппликатор Кузнецова",
+        "url": "https://www.wildberries.ru/catalog/768215591/detail.aspx?size=1123556263"
+      },
+      {
+        "text": "Тарелки Luminarc",
+        "url": "https://www.wildberries.ru/catalog/346617939/detail.aspx?size=514237352"
+      },
+      {
+        "text": "Сервировачные тарелки",
+        "url": "https://ozon.ru/t/2OuXKsv"
+      },
+      {
+        "text": "Баттеры для тела",
+        "url": "https://ozon.ru/t/2OuVdDa"
+      }
+    ]
+  },
+    "RR8YAZSabjyO": {
+    "lastName": "Косникова",
+    "firstName": "Алёна",
+    "department": "Кредитно-страховой отдел",
+    "wish": [
+      {
+        "text": "Свеча ароматическая для дома",
+        "url": "https://www.wildberries.ru/catalog/221875902/detail.aspx?size=352369349"
+      },
+      {
+        "text": "Набор сахарниц стеклянных с крышкой",
+        "url": "https://www.wildberries.ru/catalog/1544445648/detail.aspx?size=2407684708"
+      },
+      {
+        "text": "Френч-пресс чайник заварочный металлический кофейник",
+        "url": "https://www.wildberries.ru/catalog/543390784/detail.aspx?size=748392915"
+      },
+      {
+        "text": "Термокружка для чая и кофе",
+        "url": "https://market.yandex.ru/cc/Bku424"
+      },
+            {
+        "text": "Щелкунчик",
+        "url": "https://market.yandex.ru/cc/BktkF5"
+      }
+    ]
+  },
+    "RMO1obou2m6d": {
+    "lastName": "Забирова",
+    "firstName": "Ирина",
+    "department": "Диспетчер",
+    "wish": [
+      {
+        "text": "Бокалы для Вина",
+        "url": "https://www.ozon.ru/product/bokaly-dlya-vina-regent-inox-nabor-bokalov-2-sht-550-ml-4891301047/?sh=F2TMTpBWyQ"
+      },
+      {
+        "text": "Настольная детективная игра",
+        "url": "https://www.ozon.ru/product/nastolnaya-detektivnaya-igra-dlya-vsey-semi-dlya-kompanii-3800724378/?sh=F2TMTpBWyQ"
+      },
+      {
+        "text": "Книга",
+        "url": "https://www.wildberries.am/catalog/1015882651/detail.aspx"
+      },
+      {
+        "text": "Скраб для тела",
+        "url": "https://www.wildberries.am/catalog/18165016/detail.aspx"
+      }
+    ]
+  },
+    "9VfsJokKiJnX": {
+    "lastName": "Митенков",
+    "firstName": "Максим",
+    "department": "Отдел Продаж",
+    "wish": "Мне много не нужно, хочу Мужской ремень 54 размера и Чехол на телефон Huawei Pura 70"
+  },
+  "mr1g61yRhufe": {
+    "lastName": "Агабекян",
+    "firstName": "Эдгар",
+    "department": "Отдел Продаж",
+    "wish": [
+      "Кофемолку электрическую",
+      {
+        "text": "Рамку",
+        "url": "https://www.wildberries.am/catalog/1901928203/detail.aspx"
+      }
+    ]
   }
 }
