@@ -74,7 +74,7 @@
     "firstName": "Виталий",
     "department": "Отдел Продаж",
     "wish": [
-      "Сертификат в Hederson",
+      "Сертификат в Henderson",
       {
         "text": "Рубашка",
         "url": "https://www.wildberries.ru/catalog/977240655/detail.aspx?size=1523546847",
@@ -190,6 +190,18 @@
     "lastName": "Агабекян",
     "firstName": "Эдгар",
     "department": "Отдел Продаж",
+    "wish": [
+      "Кофемолку электрическую",
+      {
+        "text": "Рамку",
+        "url": "https://www.wildberries.am/catalog/1901928203/detail.aspx"
+      }
+    ]
+  },
+  "BBEufgWBVIv1": {
+    "lastName": "Лонина",
+    "firstName": "Альбина",
+    "department": "Администратор Зала",
     "wish": [
       "Кофемолку электрическую",
       {
